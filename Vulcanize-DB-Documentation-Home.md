@@ -1,5 +1,3 @@
-## Table of Contents
-
 ### What is Vulcanize DB?
 
 Vulcanize DB is a set of tools that make it easier for developers to write application-specific indexes and caches for
