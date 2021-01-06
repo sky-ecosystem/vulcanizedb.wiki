@@ -24,6 +24,10 @@ ultimately expose it via a graphQL API.
 ### What type of hardware do I need to run vulcanizedb? 
 * Insert recommended machine resources required
 
+### What type of Ethereum Node do I need to run vulcanizedb?
+- [See existing node specs doc.](https://github.com/makerdao/vulcanizedb/blob/prod/documentation/node-specs.md)
+- [Geth Nodes currently syncing Maker Data API](https://www.notion.so/Geth-nodes-531e8ab96c31416da0653498bb0a3c07).
+
 ### What do each of the subcommands do? 
 * Add descriptions of each of the commands like `backfillEvents`, `backfillStorage`, `extractDiffs`, `compose`, `execute`, `headerSync`, and `resetHeaderCheckCount`?
 
